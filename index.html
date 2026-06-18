@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokémon Pokédex</title>
+    <link rel="stylesheet" href="profetofinal.css">
+</head>
+
+<body>
+    <header id="header">
+        <h1>Pokémon Database</h1>
+    </header>
+
+    <nav>
+         <fieldset id="nav-fieldset">
+            <legend>Outros</legend>
+            <ul>
+                <li><a href="pokedex.html">Pokedex</a></li>
+                <li><a href="game-mechanics.html">Game Mechanics</a></li>
+                <li><a href="games.html">Pokémon Games</a></li>
+                <li><a href="communityandOthers.html">Community & Others</a></li>
+                <li><button id="btn-combate">Status de Combate</button></li>
+                <li><button id="btn-fisicas">Informações Físicas</button></li>
+            </ul>
+         </fieldset>
+    </nav>
+
+    <div id="search-container">
+        <input type="text" id="pokemon-search" placeholder="Filtrar por nome ou número...">
+    </div>
+
+    <h2 id="title">Pokédex</h2>
+
+    <p id="filter-section">
+        Tipo: 
+        <select id="type-filter">
+            <option value="">- TODOS -</option>
+            <option value="normal">Normal</option>
+            <option value="fire">Fire</option>
+            <option value="water">Water</option>
+            <option value="electric">Electric</option>
+            <option value="grass">Grass</option>
+            <option value="ice">Ice</option>
+            <option value="fighting">Fighting</option>
+            <option value="poison">Poison</option>
+            <option value="ground">Ground</option>
+            <option value="flying">Flying</option>
+            <option value="psychic">Psychic</option>
+            <option value="bug">Bug</option>
+            <option value="rock">Rock</option>
+            <option value="ghost">Ghost</option>
+            <option value="dragon">Dragon</option>
+            <option value="dark">Dark</option>
+            <option value="steel">Steel</option>
+            <option value="fairy">Fairy</option>
+        </select>
+    </p>
+
+    <div id="error-message"></div>
+
+    <div class="main-tables-wrapper">
+        <div class="table-column">
+            <h3>Status de Combate</h3>
+            <table id="pokemon-table">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Sprite</th>
+                        <th>Name</th>
+                        <th>Type</th>
+                        <th>HP</th>
+                        <th>Attack</th>
+                        <th>Defense</th>
+                        <th>Special Attack</th>
+                        <th>Special Defense</th>
+                        <th>Speed</th>
+                    </tr>
+                </thead>    
+                <tbody id="pokemon-stats-body"></tbody>
+            </table>
+        </div>
+
+        <div class="table-column">
+            <h3>Informações Físicas</h3>
+            <table id="info-table">
+               <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Sprite</th>
+                    <th>Nome</th>
+                    <th>Peso</th>
+                    <th>Altura</th>
+                    <th>Habilidades</th>
+                </tr>
+               </thead>
+               <tbody id="pokemon-info-body"></tbody>
+            </table>
+        </div>
+    </div>
+
+    <footer id="footer" class="footer">
+        <p>&copy; Todos os direitos reservados - Playtime Co.- C&A - JCJenson in Space - Fazbear Entertainment - Joey Drew Studios Inc. - Umbrella Corporation</p>
+    </footer>
+
+    <script src="projetofinal.js"></script>
+</body>
+</html>
